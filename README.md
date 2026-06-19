@@ -115,6 +115,7 @@ claude skill install author/skill-name
 | **Stripe Payments** | Stripe | 支付处理、订阅管理 |
 | **Vercel Deploy** | Vercel | 自动部署、预览 |
 | **Figma Design** | Figma | 设计稿分析、导出 |
+| [**NotFair**](https://github.com/nowork-studio/NotFair) | nowork-studio | SEO、GEO、Google Ads MCP、Meta Ads MCP、Google Search Console MCP、Google Analytics (GA4) MCP 营销 Skills（~2.9k ⭐） |
 
 ---
 
